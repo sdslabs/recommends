@@ -112,6 +112,7 @@ We have divided these in several categories that make them easier to digest.
 * [LearnOpenGL](https://learnopengl.com/): The best one-shot resource for learning OpenGL.
 * [Scratch A Pixel](https://www.scratchapixel.com/index.html): Great resource for leaning graphics programming.
 * [p5js](https://p5js.org/): The best beginniner friendly way to get into graphics programming.
+* [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/): On a WebGPU device, pause the demo to compare frame times with and without lightning. Open *View WGSL* and choose `cloud/lightning.wgsl` under *Jump to source* to see how the bolt is drawn. The demo flashes. You can read the shaders without WebGPU.
 
 ### 3D graphics
 
